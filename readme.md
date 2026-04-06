@@ -123,8 +123,10 @@ otpauth URI を文字列で返します。
   require_once('/path/to/base32.php');
   require_once('/path/to/otp.php');
 
+  $service = 'service';
+  $userid = 'user';
   $secret = Base32\base32_encode("\xc0\x9c\x6b\x63\xd7\x07\x12\x67\xe1\x30\x1b\xa3\xc6\xcd\xf4\x82\x2e\x5d\x2a\xe1");
-  echo Otp\otpauthuri_generate('totp', 'service', 'user', $secret, 'SHA1', 6, 30);
+  echo Otp\otpauthuri_generate('totp', $service, $userid, $secret, 'SHA1', 6, 30);
 ?>
 ```
 上の例の出力は以下となります。
