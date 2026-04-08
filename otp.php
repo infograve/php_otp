@@ -1,4 +1,7 @@
 <?php
+/* © 2026 Ko1 "infograve" IMMR ( https://github.com/infograve/php_otp ) ----------
+   Licensed under the MIT License ( https://opensource.org/licenses/mit-license.php ) */
+
   namespace Otp;
 
 /*
